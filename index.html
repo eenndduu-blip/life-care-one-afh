@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: city + phone in the title help Google searches like "adult family home Tacoma" -->
+<title>Life Care One Adult Family Home | Tacoma, WA | (206) 307-6931</title>
+<meta name="description" content="Life Care One AFH LLC is a licensed adult family home in Northeast Tacoma offering private duty nursing, DDA, dementia, mental health, and short- and long-term care. Medicaid and private pay.">
+<link rel="icon" type="image/png" href="photos/favicon.png">
+<link rel="apple-touch-icon" href="photos/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+  /* ---------- Tokens ---------- */
+  :root{
+    --paper:#F8F5EF;
+    --ink:#1A2E28;
+    --ink-soft:#4E5F59;
+    --sky:#ECE6DA;
+    --saffron:#C4A46A;
+    --berbere:#1A2E28;
+    --leaf:#8C7140;
+    --line:#DDD5C6;
+    --display:"Cormorant Garamond", "Times New Roman", serif;
+    --body:"Atkinson Hyperlegible", system-ui, sans-serif;
+    --wrap:min(1160px, 100% - 2.5rem);
+    --check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%231A2E28'/%3E%3Cpath d='M5.5 10.5l3 3 6-7' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--saffron);outline-offset:3px;border-radius:4px}
+  .wrap{width:var(--wrap);margin-inline:auto}
+  h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em}
+  h2{font-size:clamp(2.2rem,4.6vw,3.2rem)}
+  h3{font-size:1.55rem}
+  p{margin:0 0 1em}
+  .eyebrow{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--leaf);margin:0 0 .9rem}
+  .sub{color:var(--ink-soft);max-width:60ch;margin-top:1rem}
+  .ph{border-bottom:2px dashed var(--saffron)} /* placeholder text to replace */
+  .band{height:4px;background:var(--saffron)}
+  .band--thin{height:3px}
+  section.block{padding:clamp(4rem,8vw,6.5rem) 0}
+  .center{text-align:center}.center .sub{margin-inline:auto}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.5rem;border-radius:999px;font:700 1.05rem var(--body);text-decoration:none;border:2px solid currentColor;cursor:pointer;transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn--primary{background:var(--saffron);border-color:var(--saffron);color:var(--ink)}
+  .btn--light{background:transparent;color:#fff}
+  .btn--ghost{background:transparent;color:var(--ink)}
+
+  /* ---------- Utility bar + header ---------- */
+  .util{background:var(--ink);color:var(--paper);font-size:.92rem}
+  .util .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;align-items:center;justify-content:space-between;padding-block:.5rem}
+  .util a{text-decoration:none}
+  .util .left{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
+  .util .hiring{background:var(--saffron);color:var(--ink);font-weight:700;padding:.25rem .9rem;border-radius:999px}
+  .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
+  .brand{font-family:var(--display);font-weight:600;letter-spacing:.06em;font-size:1.5rem;text-decoration:none;display:flex;align-items:center;gap:.65rem;line-height:1}
+  .brand img{width:46px;height:46px}
+  .brand .name{display:flex;flex-direction:column;gap:.2rem}
+  .brand small{font-family:var(--body);font-size:.75rem;color:var(--ink-soft);letter-spacing:.12em}
+  .nav{display:flex;gap:1.4rem;align-items:center}
+  .nav a{text-decoration:none;font-size:1rem}
+  .nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+  .nav .btn{padding:.55rem 1.1rem;font-size:.95rem}
+
+  /* ---------- Hero: photo + form ---------- */
+  .hero{position:relative;color:#fff;
+    /* Photo of the home, taken from the business card */
+    background:linear-gradient(100deg,rgba(20,40,36,.92) 0%,rgba(20,40,36,.72) 45%,rgba(20,40,36,.35) 100%),url("photos/house.jpg") center 40%/cover,var(--ink)}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(2rem,5vw,4rem);align-items:center;padding-block:clamp(3.5rem,8vw,6rem)}
+  .stars{font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--saffron);margin-bottom:.6rem}
+  .stars b{color:var(--saffron);letter-spacing:.1em}
+  .hero h1{font-size:clamp(2.8rem,6.4vw,5rem)}
+  .hero h1 em{font-style:italic;color:var(--saffron)}
+  .hero .lede{font-size:1.25rem;max-width:40ch;margin:1.4rem 0 2rem;opacity:.92}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+  .badges{list-style:none;margin:2.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+  .badges li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.35rem .95rem;font-size:.92rem}
+
+  .card-form{background:var(--paper);color:var(--ink);border-radius:24px;padding:1.75rem;position:relative;overflow:hidden;box-shadow:0 30px 60px -25px rgba(0,0,0,.5)}
+  .card-form::before{content:"";position:absolute;inset:8px;border:1px solid var(--saffron);border-radius:18px;pointer-events:none}
+  .card-form h2{font-size:1.7rem;margin:.4rem 0 .3rem}
+  .card-form > p{font-size:.98rem;color:var(--ink-soft)}
+  form{display:grid;gap:.85rem}
+  label{display:grid;gap:.3rem;font-size:.92rem;font-weight:700}
+  input,select,textarea{font:inherit;font-weight:400;font-size:1rem;padding:.75rem .95rem;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);width:100%}
+  textarea{min-height:96px;resize:vertical}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+  .form-note{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+  /* ---------- When care gets harder ---------- */
+  .needs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.5rem}
+  .need{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem 1.7rem;display:grid;gap:.6rem}
+  .need .worry{font-family:var(--display);font-size:1.3rem;line-height:1.25}
+  .need .answer{color:var(--ink-soft);margin:0;padding-left:1.1rem;border-left:3px solid var(--saffron)}
+
+  /* ---------- Amenities checklist ---------- */
+  .amen{background:var(--sky)}
+  .amen-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+  .checks{list-style:none;margin:0;padding:0;columns:2;column-gap:2rem}
+  .checks li{break-inside:avoid;padding:.55rem 0 .55rem 2rem;border-bottom:1px solid var(--line);background:var(--check) no-repeat 0 .85rem/20px 20px}
+
+  /* ---------- Conditions ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:2rem;list-style:none;padding:0}
+  .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.1rem;font-weight:700;font-size:1rem}
+
+  /* ---------- Rooms ---------- */
+  .rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem;align-items:start}
+  .room{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+  .room .img{aspect-ratio:4/3;background:var(--sky) center/cover;display:flex;align-items:flex-end;padding:.8rem}
+  .room .img span{background:rgba(255,255,255,.85);border-radius:999px;padding:.2rem .7rem;font-size:.85rem;color:var(--ink-soft)}
+  .room .body{padding:1.3rem 1.4rem 1.5rem}
+  .room h3{margin-bottom:.4rem}
+  .room p{margin:0;color:var(--ink-soft);font-size:1rem}
+  .gallery-link{margin-top:1.5rem;display:inline-block;font-weight:700}
+
+  /* ---------- Activities ---------- */
+  .acts{background:var(--ink);color:var(--paper)}
+  .acts .eyebrow{color:var(--saffron)}
+  .acts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.15);border-radius:20px;overflow:hidden;margin-top:2.5rem}
+  .acts-grid div{background:var(--ink);padding:1.4rem 1.5rem}
+  .acts-grid b{display:block;font-family:var(--display);font-weight:600;font-size:1.4rem;color:var(--saffron);margin-bottom:.2rem}
+  .acts-grid span{font-size:.98rem;opacity:.85}
+
+  /* ---------- Why us + about ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+  .portrait{aspect-ratio:4/5;max-width:440px;border-radius:220px 220px 24px 24px;background:var(--sky) center/cover;border:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;padding:1.2rem;color:var(--ink-soft)}
+  blockquote{margin:0 0 1.4rem;font-family:var(--display);font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.28}
+  .diff{list-style:none;margin:1.5rem 0 0;padding:0}
+  .diff li{padding:.55rem 0 .55rem 2rem;background:var(--check) no-repeat 0 .85rem/20px 20px}
+
+  /* ---------- Process (a real sequence, so numbered) ---------- */
+  .steps{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;counter-reset:s}
+  .steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.5rem;position:relative}
+  .steps li::before{content:counter(s);display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--ink);color:var(--saffron);font-family:var(--display);font-size:1.2rem;margin-bottom:1rem}
+  .steps h3{font-size:1.2rem;margin-bottom:.4rem}
+  .steps p{margin:0;font-size:1rem;color:var(--ink-soft)}
+
+  /* ---------- Reviews ---------- */
+  .reviews{background:var(--sky)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.5rem}
+  .rev{background:#fff;border-radius:20px;padding:1.6rem;border:1px solid var(--line)}
+  .rev .s{color:var(--saffron);letter-spacing:.12em}
+  .rev p{margin:.6rem 0 1rem}
+  .rev cite{font-style:normal;font-weight:700;font-size:.95rem}
+
+  /* ---------- Location + payment ---------- */
+  .map{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--sky)}
+  .map iframe{position:relative;z-index:1;width:100%;height:100%;border:0}
+  /* Shown underneath the map; visible only if the map can't load */
+  .map-fallback{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:.4rem;text-align:center;padding:1.5rem;color:var(--ink)}
+  .map-fallback svg{width:44px;height:44px}
+  .map-fallback strong{font-family:var(--display);font-size:1.5rem;font-weight:600}
+  .pay{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+  .pay div{border:1px solid var(--line);border-radius:18px;padding:1.4rem;background:#fff}
+  .pay h3{font-size:1.15rem;margin-bottom:.4rem}
+  .pay p{margin:0;font-size:1rem;color:var(--ink-soft)}
+
+  /* ---------- FAQ ---------- */
+  details{border-bottom:1px solid var(--line);padding:1.1rem 0}
+  summary{cursor:pointer;font-weight:700;font-size:1.15rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:var(--display);font-size:1.8rem;line-height:1;color:var(--leaf)}
+  details[open] summary::after{content:"–"}
+  details p{margin:.75rem 0 0;color:var(--ink-soft)}
+  .faq{max-width:820px;margin:2rem auto 0}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--ink);color:var(--paper)}
+  .contact .eyebrow{color:var(--saffron)}
+  .contact a{color:var(--paper)}
+  .contact .split{align-items:start}
+  .contact-lines{font-size:1.15rem;line-height:1.9;margin-top:1.5rem}
+  .contact-lines .big{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.5rem);display:block;text-decoration:none}
+  .contact input,.contact select,.contact textarea{background:#28453F;border-color:#4C625D;color:var(--paper)}
+  .contact .form-note{color:var(--paper);opacity:.75}
+
+  footer{padding:2rem 0 3rem;font-size:.95rem;color:var(--ink-soft)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+  .foot-brand{display:flex;align-items:center;gap:.75rem}
+  .foot-brand img{width:40px;height:40px}
+  .contact-logo{width:72px;height:72px;margin-bottom:1rem}
+
+  /* ---------- Motion ---------- */
+  @media (prefers-reduced-motion:no-preference){
+    .hero .copy > *,.card-form{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+    .hero .copy > *:nth-child(2){animation-delay:.08s}
+    .hero .copy > *:nth-child(3){animation-delay:.16s}
+    .hero .copy > *:nth-child(4){animation-delay:.24s}
+    .hero .copy > *:nth-child(5){animation-delay:.32s}
+    .card-form{animation-delay:.3s}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .hero .wrap,.split,.amen-grid{grid-template-columns:1fr}
+    .rooms,.rev-grid,.pay{grid-template-columns:1fr 1fr}
+    .steps,.acts-grid{grid-template-columns:1fr 1fr}
+    .nav a:not(.btn){display:none}
+  }
+  @media (max-width:620px){
+    body{font-size:1.06rem}
+    .needs,.rooms,.rev-grid,.pay,.steps,.form-row{grid-template-columns:1fr}
+    .checks{columns:1}
+    .util .left a:nth-child(3){display:none}
+    .brand small{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ UTILITY BAR ============ -->
+<div class="util">
+  <div class="wrap">
+    <div class="left">
+      <a href="tel:+12063076931">☎ (206) 307-6931</a>
+      <a href="mailto:kal4jesus@gmail.com">✉ kal4jesus@gmail.com</a>
+      <a href="#location">⌂ 6220 25th St NE, Tacoma</a>
+    </div>
+    <a class="hiring" href="mailto:kal4jesus@gmail.com?subject=Caregiver%20job">We're hiring caregivers</a>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="photos/logo.png" alt="" width="46" height="46"><span class="name">LIFE CARE ONE <small>ADULT FAMILY HOME · LLC</small></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#care">Care</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#life">Activities</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--primary" href="#contact">Schedule a tour</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <p class="stars">Compassionate care. Elegant living.</p>
+        <h1>A beautiful home in Tacoma, <em>cared for like family.</em></h1>
+        <p class="lede">Life Care One is a licensed adult family home in Northeast Tacoma. We provide private duty nursing, DDA, dementia, mental health, and short- and long-term care for a small group of residents.</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="tel:+12063076931">Call (206) 307-6931</a>
+          <a class="btn btn--light" href="#contact">Schedule a private tour</a>
+        </div>
+        <ul class="badges">
+          <li>Licensed by WA State DSHS</li>
+          <li>Small, family-style home</li>
+          <li>Medicaid &amp; private pay</li>
+          <li>Serving Tacoma &amp; Pierce County</li>
+        </ul>
+      </div>
+
+      <div class="card-form">
+        <h2>Ask about a room</h2>
+        <p>Tell us a little about your loved one. We'll call you back, usually the same day.</p>
+        <!-- Forms are delivered by FormSubmit (formsubmit.co) to Hirut's email -->
+        <form action="https://formsubmit.co/kal4jesus@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New request from the Life Care One website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_cc" value="yirga4jesus@gmail.com">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <div class="form-row">
+            <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email"></label>
+          </div>
+          <label>Message (optional)<textarea name="message" placeholder="Care needs, move-in timing, questions"></textarea></label>
+          <button class="btn btn--primary" type="submit">Send request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"></div>
+
+  <!-- ============ WHEN CARE GETS HARDER ============ -->
+  <section class="block" id="care">
+    <div class="wrap">
+      <p class="eyebrow">When care at home gets harder</p>
+      <h2>You don't have to carry this alone.</h2>
+      <p class="sub">If you're worried about any of these, a small home with steady caregivers may be the right next step.</p>
+      <div class="needs">
+        <div class="need"><span class="worry">Forgetting, confusion, or wandering at night</span><p class="answer">Calm daily routines for memory loss, with caregivers awake and checking in all night.</p></div>
+        <div class="need"><span class="worry">Falls, weak balance, or help getting around</span><p class="answer">Hands-on help with walking, transfers, bathing and dressing, in a single-level home set up for safety.</p></div>
+        <div class="need"><span class="worry">Missed meals and mixed-up medications</span><p class="answer">Three home-cooked meals a day and medications given on time, every time.</p></div>
+        <div class="need"><span class="worry">Coming home from the hospital, or you're worn out</span><p class="answer">Recovery and respite stays with a clear care plan and regular updates for the family.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AMENITIES CHECKLIST ============ -->
+  <section class="block amen">
+    <div class="wrap amen-grid">
+      <div>
+        <p class="eyebrow">Everything included</p>
+        <h2>Care and comfort, all under one roof.</h2>
+        <p class="sub">Everything a large facility offers, in a house where everyone knows each other's names.</p>
+        <a class="btn btn--primary" href="#contact" style="margin-top:1rem">Ask about availability</a>
+      </div>
+      <ul class="checks">
+        <li>24-hour awake caregivers</li>
+        <li>Home-cooked meals and snacks</li>
+        <li>Medication management</li>
+        <li>Bathing, dressing and grooming</li>
+        <li>Full incontinence care</li>
+        <li>Diabetic and special diets</li>
+        <li>Doctor and nurse visits coordinated</li>
+        <li>Hospice care welcome</li>
+        <li>Housekeeping and laundry</li>
+        <li>Flexible wake-up and bedtimes</li>
+        <li>Activities matched to ability</li>
+        <li>Call buttons in every room</li>
+        <li>Wheelchair accessible throughout</li>
+        <li>Private and shared rooms</li>
+        <li>TV and Wi-Fi in each room</li>
+        <li>Rides to appointments arranged</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONDITIONS ============ -->
+  <section class="block center">
+    <div class="wrap">
+      <p class="eyebrow">Conditions we care for</p>
+      <h2>Experienced with complex needs.</h2>
+      <p class="sub">Private Duty Nursing (PDN) · DDA · Dementia · Mental Health · Short- and long-term care</p>
+      <ul class="chips">
+        <li>Private duty nursing (PDN)</li><li>DDA clients</li><li>Dementia</li><li>Alzheimer's</li><li>Parkinson's</li><li>Diabetes</li><li>Stroke recovery</li>
+        <li>Mobility limits</li><li>Incontinence</li><li>Mental health</li>
+        <li>Hospice and end of life</li><li>Respite stays</li><li>Short- and long-term stays</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ROOMS ============ -->
+  <section class="block" id="rooms" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Our home</p>
+      <h2>An elegant home on a quiet Tacoma street.</h2>
+      <p class="sub">Every bedroom has a comfortable bed, storage, a TV and a call button. Bring photos, a favorite chair and the quilt from home.</p>
+      <div class="rooms">
+        <article class="room"><div class="img" style="background-image:url('photos/house.jpg')"></div><div class="body"><h3>The house</h3><p>Meals at one table, a sunny living room, and a backyard for warm afternoons.</p></div></article>
+        <article class="room"><div class="body"><h3>Private room</h3><p>A peaceful room of their own, with space for personal furniture and family photos.</p></div></article>
+        <article class="room"><div class="body"><h3>Shared room</h3><p>A good fit for couples, or for residents who enjoy company. A lower monthly rate.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACTIVITIES ============ -->
+  <section class="block acts" id="life">
+    <div class="wrap">
+      <p class="eyebrow">Daily life</p>
+      <h2>Good days, together.</h2>
+      <div class="acts-grid">
+        <div><b>Music</b><span>Sing-alongs and favorite songs</span></div>
+        <div><b>Gentle exercise</b><span>Chair exercises and short walks</span></div>
+        <div><b>Gardening</b><span>Flowers and herbs in the backyard</span></div>
+        <div><b>Games and puzzles</b><span>Cards, bingo and memory games</span></div>
+        <div><b>Movie nights</b><span>Old favorites with popcorn</span></div>
+        <div><b>Birthdays</b><span>Every resident's day is celebrated</span></div>
+        <div><b>Holiday parties</b><span>Families are invited to join</span></div>
+        <div><b>Family visits</b><span>Loved ones welcome every day</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT + WHY US ============ -->
+  <section class="block" id="about">
+    <div class="wrap split">
+      <div class="portrait" style="background-image:url('photos/owner.jpg');background-position:center 20%" role="img" aria-label="Hirut Tafse, owner of Life Care One"></div>
+      <div>
+        <p class="eyebrow">Meet Hirut Tafse, our owner</p>
+                <p>Hirut Tafse is the owner and provider of Life Care One. She is at the home every day and is the person you call with any question.</p>
+        <ul class="diff">
+          <li>A small group of residents, never crowded</li>
+          <li>Care plans reviewed every month</li>
+          <li>You talk directly with the owner</li>
+          <li>Certified, background-checked caregivers</li>
+          <li>Trained in dementia and mental health care</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Moving in</p>
+      <h2>Four simple steps.</h2>
+      <ol class="steps">
+        <li><h3>Call or write</h3><p>Tell us what's going on. We'll answer every question, with no pressure.</p></li>
+        <li><h3>Visit the home</h3><p>See the rooms, meet the caregivers and residents, and stay for coffee.</p></li>
+        <li><h3>Care assessment</h3><p>We review health history, needs and preferences and write a personal care plan.</p></li>
+        <li><h3>Move-in day</h3><p>We coordinate medications, doctors and paperwork so the move feels easy.</p></li>
+      </ol>
+    </div>
+  </section>
+
+
+  <!-- ============ LOCATION + PAYMENT ============ -->
+  <section class="block" id="location">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Where we are</p>
+          <h2>Serving Tacoma and Pierce County families.</h2>
+          <p class="sub">In Northeast Tacoma, close to Federal Way, Fife and Milton, and an easy drive from St. Joseph Medical Center and MultiCare Tacoma General.</p>
+          <p style="font-size:1.2rem;margin-top:1.5rem"><strong>6220 25th St NE<br>Tacoma, WA 98422</strong></p>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=6220+25th+St+NE,+Tacoma,+WA+98422" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <div class="map">
+          <div class="map-fallback">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#C4A46A"/></svg>
+            <strong>6220 25th St NE</strong>
+            <span>Tacoma, WA 98422</span>
+            <a href="https://www.google.com/maps/place/6220+25th+St+NE,+Tacoma,+WA+98422/@47.2786873,-122.3642612,171m/data=!3m1!1e3!4m6!3m5!1s0x5490566b01e1e4d5:0xd92052006e246832!8m2!3d47.2786537!4d-122.3638306" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+          <iframe title="Map showing Life Care One at 6220 25th St NE, Tacoma, WA 98422" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=6220+25th+St+NE,+Tacoma,+WA+98422&amp;ll=47.2786537,-122.3638306&amp;t=h&amp;z=19&amp;output=embed"></iframe>
+        </div>
+      </div>
+
+      <div class="pay">
+        <div><h3>Medicaid / COPES</h3><p>We welcome residents funded through Washington DSHS. Ask your case manager about adult family home placement.</p></div>
+        <div><h3>Private pay</h3><p>The monthly rate depends on care needs. Call us for an assessment and a clear quote.</p></div>
+        <div><h3>DDA and PDN</h3><p>We serve DDA clients and residents authorized for private duty nursing. We work with your case manager on the details.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="block center" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Questions families ask</p>
+      <h2>Before you visit</h2>
+      <div class="faq" style="text-align:left">
+        <details><summary>How is an adult family home different from assisted living?</summary><p>An adult family home is a licensed private house for up to six residents. Care is more personal, caregivers stay the same, and the staff-to-resident ratio is much higher than in a large assisted living building.</p></details>
+        <details><summary>How much does it cost?</summary><p>It depends on the room and the level of care. We accept Medicaid and private pay. Call us and we'll give you a clear monthly quote after a care assessment.</p></details>
+        <details><summary>Do you have a room open now?</summary><p>Availability changes often. Call and we'll tell you what's open today.</p></details>
+        <details><summary>Can family visit any time?</summary><p>Yes. Family and friends are welcome every day, and you're always invited to holiday parties.</p></details>
+        <details><summary>Can my loved one stay if their needs increase?</summary><p>In most cases, yes. We review care plans monthly and work with doctors, home health and hospice so residents can stay in the home they know.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"></div>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="block contact" id="contact">
+    <div class="wrap split">
+      <div>
+        <img class="contact-logo" src="photos/logo-light.png" alt="" width="72" height="72">
+        <p class="eyebrow">Schedule a tour</p>
+        <h2>Call to arrange a private tour.</h2>
+        <p style="margin-top:1rem;opacity:.85">Tell us what your loved one needs and when you'd like to visit. We'll help you work out the next step.</p>
+        <div class="contact-lines">
+          <a class="big" href="tel:+12063076931">(206) 307-6931</a>
+          <a href="mailto:kal4jesus@gmail.com">kal4jesus@gmail.com</a><br>
+          6220 25th St NE · Tacoma, WA 98422
+        </div>
+      </div>
+      <form action="https://formsubmit.co/kal4jesus@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New request from the Life Care One website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_cc" value="yirga4jesus@gmail.com">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <div class="form-row">
+          <label>First name<input name="first" autocomplete="given-name" required></label>
+          <label>Last name<input name="last" autocomplete="family-name"></label>
+        </div>
+        <div class="form-row">
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email"></label>
+        </div>
+        <label>Who is the care for?
+          <select name="for"><option>My parent</option><option>My spouse</option><option>Myself</option><option>A client (case manager)</option><option>Someone else</option></select>
+        </label>
+        <label>Message<textarea name="message"></textarea></label>
+        <div><button class="btn btn--primary" type="submit">Request a tour</button></div>
+        <p class="form-note">We usually call back the same day.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="foot-brand"><img src="photos/logo.png" alt="" width="40" height="40"><span>© 2026 Life Care One AFH LLC</span></span>
+    <span>We welcome residents of every race, religion, national origin, sex, disability and age.</span>
+  </div>
+</footer>
+<div class="band band--thin" aria-hidden="true"></div>
+
+</body>
+</html>
